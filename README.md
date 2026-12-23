@@ -25,6 +25,7 @@ This exploit relies on a trio of oversights in the OP-TEE AVB trustlet implement
 ## Tested devices
 
 - Onn 4K Plus (coffey): Working, unpatched as of 2026-12-22
+- Onn 4K Pro (jarvis2): Working, unpatched as of 2026-12-23
 - Google TV Streamer (kirkwood): **NOT working**, Google's AVB TA implementation doesn't allow public login.
 
 ## Building
